@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# Downloaded dictionary data
+/data/
+
+# IDE
+.idea/
+.vscode/
+
+# Python packaging
+dist/
+build/
+*.egg-info/
