@@ -1,6 +1,6 @@
 # JMdict Importer
 
-A general-purpose project for importing Japanese dictionary data from JMdict into PostgreSQL.
+A general-purpose project for importing Japanese dictionary data from JMdict into PostgreSQL / SQLite.
 
 The project serves as a reusable foundation for other applications that require Japanese dictionary data, providing a structured relational database that can be extended to fit different use cases.
 
